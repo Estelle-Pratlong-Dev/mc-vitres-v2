@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://estelle-pratlong-dev.github.io/mc-vitres-v2/sitemap.xml
+Sitemap: https://mc-vitres.fr/sitemap.xml

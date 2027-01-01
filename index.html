@@ -5,15 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>MC-VITRES | Lavage de vitres et nettoyage professionnel à Graveson</title>
     <meta name="description" content="MC-VITRES, laveur de vitres professionnel à Graveson : lavage de vitres, entretien de locaux, nettoyage de hottes professionnelles, remise en état après travaux. Intervention autour d'Avignon, Châteaurenard, Saint-Rémy-de-Provence, Arles, Tarascon et Beaucaire." />
-    <link rel="canonical" href="https://estelle-pratlong-dev.github.io/mc-vitres-v2/" />
+    <link rel="canonical" href="https://mc-vitres.fr/" />
 
     <!-- Open Graph / partage sur les réseaux -->
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="fr_FR" />
     <meta property="og:title" content="MC-VITRES | Lavage de vitres et nettoyage professionnel à Graveson" />
     <meta property="og:description" content="Laveur de vitres professionnel à Graveson : lavage de vitres, entretien de locaux, nettoyage de hottes professionnelles et remise en état après travaux." />
-    <meta property="og:url" content="https://estelle-pratlong-dev.github.io/mc-vitres-v2/" />
-    <meta property="og:image" content="https://estelle-pratlong-dev.github.io/mc-vitres-v2/img/og-image.png" />
+    <meta property="og:url" content="https://mc-vitres.fr/" />
+    <meta property="og:image" content="https://mc-vitres.fr/assets/img/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
 
     <!-- Préconnexions (accélère le chargement des polices) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -26,58 +28,70 @@
     <!-- Ubuntu + Cinzel Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&family=Cinzel:wght@500;700&display=swap" rel="stylesheet" />
 
-    <!-- Favicon -->
-    <link rel="icon" type="image/svg+xml" href="img/favicon.svg" />
+    <!-- Identité du site -->
+    <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png" />
 
-    <!-- Mon fichier CSS -->
-    <link rel="stylesheet" type="text/css" href="css/styles.css">
+    <!-- Styles du site -->
+    <link rel="stylesheet" type="text/css" href="/assets/css/styles.css">
 
     <!-- Données structurées (fiche entreprise locale, pour les moteurs de recherche) -->
     <script type="application/ld+json">
     {
-        "@context": "https://schema.org",
-        "@type": "LocalBusiness",
-        "name": "MC-VITRES",
-        "description": "Laveur de vitres professionnel à Graveson : lavage de vitres, entretien de locaux, nettoyage de hottes professionnelles et remise en état après travaux.",
-        "telephone": "+33686333312",
-        "email": "mikaelcapion@gmail.com",
-        "url": "https://estelle-pratlong-dev.github.io/mc-vitres-v2/",
-        "image": "https://estelle-pratlong-dev.github.io/mc-vitres-v2/img/og-image.png",
-        "address": {
-            "@type": "PostalAddress",
-            "addressLocality": "Graveson",
-            "addressCountry": "FR"
-        },
-        "areaServed": ["Graveson", "Avignon", "Châteaurenard", "Saint-Rémy-de-Provence", "Arles", "Tarascon", "Beaucaire"],
-        "sameAs": ["https://www.facebook.com/profile.php?id=100086028064666"]
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "MC-VITRES",
+      "description": "Laveur de vitres professionnel à Graveson : lavage de vitres, entretien de locaux, nettoyage de hottes professionnelles et remise en état après travaux.",
+      "telephone": "+33686333312",
+      "email": "mikaelcapion@gmail.com",
+      "url": "https://mc-vitres.fr/",
+      "image": "https://mc-vitres.fr/assets/img/og-image.png",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Graveson",
+        "addressCountry": "FR"
+      },
+      "areaServed": [
+        "Graveson",
+        "Avignon",
+        "Châteaurenard",
+        "Saint-Rémy-de-Provence",
+        "Arles",
+        "Tarascon",
+        "Beaucaire"
+      ],
+      "sameAs": [
+        "https://www.facebook.com/profile.php?id=100086028064666"
+      ]
     }
     </script>
 </head>
 <body>
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
 
-    <!-------------------------------------- NAVIGATION -------------------------------------->
-    <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+    <!-- ==================== NAVIGATION ==================== -->
+    <nav class="navbar navbar-expand-lg fixed-top" id="mainNav" aria-label="Navigation principale">
         <div class="container">
             <a class="navbar-brand" href="#accueil">MC-<span>VITRES</span></a>
             <button class="navbar-toggler" type="button" id="navToggle" aria-controls="navMain" aria-expanded="false" aria-label="Ouvrir le menu">
-                <span class="navbar-toggler-icon"></span>
+                <span class="navbar-toggler-icon" aria-hidden="true"></span>
             </button>
             <div class="navbar-collapse" id="navMain">
                 <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link" href="#accueil">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="#accueil" aria-current="location">Accueil</a></li>
                     <li class="nav-item"><a class="nav-link" href="#apropos">À propos</a></li>
                     <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
                     <li class="nav-item"><a class="nav-link" href="#zone">Zone d'intervention</a></li>
                     <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
                 </ul>
-                <a href="tel:0686333312" class="btn btn-call ms-lg-3" aria-label="Appeler MC-VITRES">
+                <a href="tel:+33686333312" class="btn btn-call ms-lg-3" aria-label="Appeler MC-VITRES au 06 86 33 33 12">
                     <i class="fas fa-phone" aria-hidden="true"></i> 06 86 33 33 12
                 </a>
             </div>
         </div>
     </nav>
 
-    <!-------------------------------------- ACCUEIL -------------------------------------->
+    <!-- ==================== ACCUEIL ==================== -->
     <header id="accueil">
         <div class="container">
             <h1>MC-VITRES</h1>
@@ -93,9 +107,9 @@
         </div>
     </header>
 
-    <main>
+    <main id="contenu" tabindex="-1">
 
-        <!-------------------------------------- A PROPOS -------------------------------------->
+        <!-- ==================== A PROPOS ==================== -->
         <section id="apropos">
             <div class="container">
                 <div class="header-page">
@@ -124,7 +138,7 @@
             </div>
         </section>
 
-        <!-------------------------------------- SERVICES -------------------------------------->
+        <!-- ==================== SERVICES ==================== -->
         <section id="services">
             <div class="container">
                 <div class="header-page">
@@ -209,7 +223,7 @@
             </div>
         </section>
 
-        <!-------------------------------------- ZONE D'INTERVENTION -------------------------------------->
+        <!-- ==================== ZONE D'INTERVENTION ==================== -->
         <section id="zone">
             <div class="container">
                 <div class="header-page">
@@ -242,7 +256,7 @@
             </div>
         </section>
 
-        <!-------------------------------------- CONTACT -------------------------------------->
+        <!-- ==================== CONTACT ==================== -->
         <section id="contact">
             <div class="container">
                 <div class="header-page">
@@ -259,15 +273,15 @@
                 <p class="text-center">Un projet, une demande de devis ? Contactez MC-VITRES.</p>
 
                 <div class="contact-links">
-                    <a href="tel:0686333312" aria-label="Téléphone">
+                    <a href="tel:+33686333312">
                         <i class="fas fa-phone" aria-hidden="true"></i>
                         <span>06 86 33 33 12</span>
                     </a>
-                    <a href="mailto:mikaelcapion@gmail.com" aria-label="Email">
+                    <a href="mailto:mikaelcapion@gmail.com">
                         <i class="fas fa-envelope" aria-hidden="true"></i>
                         <span>mikaelcapion@gmail.com</span>
                     </a>
-                    <a href="https://www.facebook.com/profile.php?id=100086028064666" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                    <a href="https://www.facebook.com/profile.php?id=100086028064666" target="_blank" rel="noopener noreferrer">
                         <i class="fa-brands fa-facebook" aria-hidden="true"></i>
                         <span>Facebook</span>
                     </a>
@@ -277,21 +291,24 @@
 
     </main>
 
-    <!-------------------------------------- FOOTER -------------------------------------->
+    <!-- ==================== PIED DE PAGE ==================== -->
     <footer>
         <div class="container">
             <p class="credit">
-                <span>&copy; <span id="year"></span> MC-VITRES — Graveson</span>
+                <span>&copy; <span data-current-year>2027</span> MC-VITRES — Graveson</span>
                 <span class="credit__sep" aria-hidden="true">·</span>
-                <span>Site réalisé par <a href="https://dev.estelle-pratlong.fr/" target="_blank" rel="noopener noreferrer">Estelle Pratlong</a></span>
+                <span>Réalisation : <a href="https://dev.estelle-pratlong.fr/" target="_blank" rel="noopener noreferrer">Estelle</a></span>
                 <span class="credit__sep" aria-hidden="true">·</span>
-                <a href="mentions-legales.html">Mentions légales</a>
+                <a href="/pages/mentions-legales.html">Mentions légales</a>
+                <span class="credit__sep" aria-hidden="true">·</span>
+                <a href="/pages/politique-confidentialite.html">Politique de confidentialité</a>
             </p>
         </div>
     </footer>
 
-    <!-- Mon script (vanilla JS, ni jQuery ni Bootstrap JS ne sont utilisés) -->
-    <script src="js/script.js"></script>
+    <!-- Scripts du site -->
+    <script src="/assets/js/site.js"></script>
+    <script src="/assets/js/script.js"></script>
 </body>
 
 </html>

@@ -3,12 +3,31 @@ Variables
 ***************************************************************/
 
 :root {
-    --color-accent:       #C9A24E;
+    --rgb-accent:         201, 162, 78;
+    --color-accent:       rgb(var(--rgb-accent));
     --color-accent-light: #E3C878;
-    --color-bg:           #17171B;
+    --rgb-bg:             23, 23, 27;
+    --color-bg:           rgb(var(--rgb-bg));
     --color-bg-alt:       #1E1E23;
     --color-text:         #F2EFE9;
     --color-text-muted:   #ABA79C;
+    --color-footer:       #101012;
+
+    /* Transparents et ombres rattachés aux couleurs de base */
+    --color-transparent: transparent;
+    --color-nav: rgba(var(--rgb-bg), 0.95);
+    --color-accent-subtle: rgba(var(--rgb-accent), 0.15);
+    --color-accent-faint: rgba(var(--rgb-accent), 0.05);
+    --color-accent-border: rgba(var(--rgb-accent), 0.25);
+    --rgb-shadow: 0, 0, 0;
+    --color-shadow-soft: rgba(var(--rgb-shadow), 0.25);
+    --color-shadow-nav: rgba(var(--rgb-shadow), 0.3);
+    --color-shadow-hover: rgba(var(--rgb-shadow), 0.35);
+    --color-shadow-strong: rgba(var(--rgb-shadow), 0.5);
+
+    /* Typographie */
+    --font-body: 'Ubuntu', sans-serif;
+    --font-heading: 'Cinzel', serif;
 }
 
 /***************************************************************
@@ -20,13 +39,14 @@ html {
 }
 
 body {
+    margin: 0;
     color: var(--color-text);
-    font-family: 'Ubuntu', sans-serif;
+    font-family: var(--font-body);
     background: var(--color-bg);
 }
 
 h1, h2, h3 {
-    font-family: 'Cinzel', serif;
+    font-family: var(--font-heading);
     font-weight: bold;
 }
 
@@ -57,6 +77,26 @@ button:focus-visible,
 .btn-accent-outline:focus-visible {
     outline: 3px solid var(--color-accent);
     outline-offset: 3px;
+}
+
+.skip-link {
+    position: fixed;
+    top: 8px;
+    left: 8px;
+    z-index: 1100;
+    padding: 10px 14px;
+    color: var(--color-bg);
+    background: var(--color-accent);
+    border-radius: 6px;
+    transform: translateY(-150%);
+}
+
+.skip-link:focus {
+    transform: translateY(0);
+}
+
+#contenu {
+    scroll-margin-top: 70px;
 }
 
 section {
@@ -92,7 +132,7 @@ section:nth-of-type(even) {
 }
 
 .btn-accent-outline {
-    background: transparent;
+    background: var(--color-transparent);
     color: var(--color-accent);
     border: 2px solid var(--color-accent);
 }
@@ -131,17 +171,17 @@ Navbar
 ***************************************************************/
 
 #mainNav {
-    background: rgba(23, 23, 27, 0.95);
-    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
+    background: var(--color-nav);
+    box-shadow: 0 2px 12px var(--color-shadow-nav);
     transition: 0.3s;
 }
 
 #mainNav.scrolled {
-    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.5);
+    box-shadow: 0 2px 12px var(--color-shadow-strong);
 }
 
 #mainNav .navbar-brand {
-    font-family: 'Cinzel', serif;
+    font-family: var(--font-heading);
     font-weight: bold;
     font-size: 20px;
     color: var(--color-text);
@@ -159,6 +199,10 @@ Navbar
 #mainNav .nav-link:hover,
 #mainNav .nav-link.active {
     color: var(--color-accent);
+}
+
+#mainNav:not(.nav-enhanced) .navbar-toggler {
+    display: none;
 }
 
 #mainNav .navbar-toggler {
@@ -190,7 +234,7 @@ header {
     padding: 170px 0 120px 0;
     text-align: center;
     color: var(--color-text);
-    background: radial-gradient(ellipse at 50% -10%, rgba(201, 162, 78, 0.15), transparent 60%), var(--color-bg);
+    background: radial-gradient(ellipse at 50% -10%, var(--color-accent-subtle), var(--color-transparent) 60%), var(--color-bg);
     overflow: hidden;
 }
 
@@ -198,7 +242,7 @@ header:before {
     content: '';
     position: absolute;
     inset: 0;
-    background-image: repeating-linear-gradient(135deg, rgba(201, 162, 78, 0.05) 0 2px, transparent 2px 60px);
+    background-image: repeating-linear-gradient(135deg, var(--color-accent-faint) 0 2px, var(--color-transparent) 2px 60px);
     pointer-events: none;
 }
 
@@ -254,9 +298,9 @@ Services
 .service {
     width: 100%;
     background: var(--color-bg-alt);
-    border: 1px solid rgba(201, 162, 78, 0.25);
+    border: 1px solid var(--color-accent-border);
     border-radius: 10px;
-    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+    box-shadow: 0 4px 16px var(--color-shadow-soft);
     padding: 30px;
     text-align: left;
     transition: 0.3s;
@@ -265,7 +309,7 @@ Services
 .service:hover {
     transform: translateY(-5px);
     border-color: var(--color-accent);
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    box-shadow: 0 8px 24px var(--color-shadow-hover);
 }
 
 .service > i {
@@ -286,7 +330,7 @@ Services
 .service ul li {
     color: var(--color-text-muted);
     padding: 4px 0;
-    border-top: 1px solid rgba(201, 162, 78, 0.15);
+    border-top: 1px solid var(--color-accent-subtle);
 }
 
 .service ul li:first-child {
@@ -354,7 +398,7 @@ Footer
 ***************************************************************/
 
 footer {
-    background: #101012;
+    background: var(--color-footer);
     color: var(--color-text-muted);
     text-align: center;
     padding: 20px 0;
@@ -384,8 +428,44 @@ footer .credit a {
     text-decoration: none;
 }
 
-footer .credit a:hover {
+footer .credit a:hover,
+footer .credit a[aria-current="page"] {
     color: var(--color-accent);
+}
+
+/***************************************************************
+Pages secondaires
+***************************************************************/
+
+.secondary-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.secondary-page main {
+    flex: 1;
+}
+
+.secondary-page .container {
+    box-sizing: border-box;
+    padding-inline: 16px;
+}
+
+.secondary-page footer .credit {
+    line-height: 1.6;
+}
+
+.error-content {
+    display: flex;
+    align-items: stretch;
+}
+
+.error-content header {
+    flex: 1;
+    display: grid;
+    place-items: center;
+    padding: 80px 0;
 }
 
 /***************************************************************
@@ -394,14 +474,22 @@ MEDIA QUERIES
 
 @media (max-width: 991px) {
 
+    #mainNav:not(.nav-enhanced) {
+        position: static;
+    }
+
     #navMain {
-        display: none;
+        display: block;
         background: var(--color-bg);
         padding: 15px 0;
         border-radius: 0 0 10px 10px;
     }
 
-    #navMain.show {
+    #mainNav.nav-enhanced #navMain {
+        display: none;
+    }
+
+    #mainNav.nav-enhanced #navMain.show {
         display: block;
     }
 

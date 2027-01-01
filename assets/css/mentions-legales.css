@@ -1,16 +1,18 @@
 /***************************************************************
-Page Mentions légales
+Pages légales et confidentialité
 Réutilise les variables de couleur de styles.css.
 ***************************************************************/
 
 .legal {
     padding: 80px 0 100px 0;
+    width: 100%;
     max-width: 720px;
     margin: 0 auto;
 }
 
 .legal .container {
     max-width: 100%;
+    overflow-wrap: anywhere;
 }
 
 .legal__retour {
